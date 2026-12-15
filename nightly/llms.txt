@@ -313,4 +313,4 @@ import "@ui5/webcomponents-icons/dist/add.js";
 
 ---
 
-Generated: 2026-12-14T13:35:41.636Z
+Generated: 2026-12-15T19:15:56.131Z
